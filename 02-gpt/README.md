@@ -25,7 +25,7 @@ Each block normalizes before attention and before the feed-forward layer, with a
 | Train | 0.9523 |
 | Validation | 1.5191 |
 
-Trained for 5 steps on a T4, in 50 minutes.
+Trained for 5000 steps on a T4, in 50 minutes.
 
 Sample output:
 
